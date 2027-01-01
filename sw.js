@@ -1,5 +1,5 @@
-// V17: network-first static shell only; never intercept OAuth/API or cache query URLs.
-const CACHE='life-quest-shell-v17';
+// V18: network-first static shell only; never intercept OAuth/API or cache query URLs.
+const CACHE='life-quest-shell-v18';
 const scope=new URL(self.registration.scope);
 const assets=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'].map(p=>new URL(p,scope).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{await caches.open(CACHE);await self.skipWaiting()})()));
